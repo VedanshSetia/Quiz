@@ -1,0 +1,60 @@
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.title1 {
+    color: #343a40;
+    font-weight: bold;
+}
+
+.panel {
+    border: 1px solid #dee2e6;
+    border-radius: 0.25rem;
+    margin-bottom: 1.5rem;
+    background-color: #ffffff;
+}
+
+.table {
+    width: 100%;
+    margin-bottom: 1rem;
+    color: #212529;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.btn {
+    border-radius: 0.25rem;
+}
+
+.btn.sub1 {
+    padding: 10px 15px;
+    font-size: 16px;
+}
+
+.navbar {
+    margin-bottom: 20px;
+}
+
+.navbar-default {
+    background-color: #f8f9fa;
+    border-color: #e7e7e7;
+}
+
+.navbar-default .navbar-brand {
+    color: #337ab7;
+}
+
+.navbar-default .navbar-nav > li > a {
+    color: #337ab7;
+}
+
+.navbar-default .navbar-nav > li > a:hover {
+    color: #23527c;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
